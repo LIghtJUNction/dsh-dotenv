@@ -1,5 +1,9 @@
 # dsh-dotenv
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1442608961.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872222794&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 为 DSH `0.2.1-rc.2` 启动阶段显式加载 dotenv 文件。使用 Node `util.parseEnv`，仅填入 `process.env` 中尚未定义的变量；已有空字符串同样保留。Node 24+，本地验收环境为 Node 26。
 
 ## 安装与配置
